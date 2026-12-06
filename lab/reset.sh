@@ -19,7 +19,7 @@ step "3. Nyalakan app, worker, nginx"
 $DC up -d --no-build app queue nginx
 for i in $(seq 1 60); do
   if $DC exec -T app sh -c 'SCRIPT_NAME=/fpm-ping SCRIPT_FILENAME=/fpm-ping REQUEST_METHOD=GET cgi-fcgi -bind -connect 127.0.0.1:9000' 2>/dev/null | grep -q pong \
-     && curl -fsS -o /dev/null http://127.0.0.1:8080/robots.txt; then break; fi
+     && curl -fsS -o /dev/null http://127.0.0.1:18080/robots.txt; then break; fi
   sleep 2
   [[ $i == 60 ]] && { echo "BERHENTI: app/nginx tidak siap"; exit 1; }
 done
