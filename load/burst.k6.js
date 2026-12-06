@@ -1,6 +1,11 @@
 import http from 'k6/http';
 import { check, sleep } from 'k6';
 import { SharedArray } from 'k6/data';
+import { Rate } from 'k6/metrics';
+
+// Proporsi request yang melebihi batas layanan (SLO) 2 detik.
+const slow = new Rate('slow_over_2s');
+const SLO_MS = 2000;
 
 const tokens = new SharedArray('tokens', () => JSON.parse(open('/runtime/tokens.json')));
 const photo = open('/load/photo.jpg', 'b');
@@ -22,7 +27,29 @@ export const options = {
     },
   },
   summaryTrendStats: ['avg', 'min', 'med', 'p(90)', 'p(95)', 'p(99)', 'max'],
+  // Threshold di bawah selalu lulus; fungsinya hanya agar k6 menyimpan statistik per endpoint
+  // di summary.json. Beban dan alur pengguna tidak berubah.
+  thresholds: {
+    'http_req_duration{name:home}': ['max>=0'],
+    'http_req_duration{name:attendance}': ['max>=0'],
+    'http_req_duration{name:history}': ['max>=0'],
+    'http_req_duration{name:sync}': ['max>=0'],
+    'http_req_failed{name:home}': ['rate>=0'],
+    'http_req_failed{name:attendance}': ['rate>=0'],
+    'http_req_failed{name:history}': ['rate>=0'],
+    'http_req_failed{name:sync}': ['rate>=0'],
+    'slow_over_2s': ['rate>=0'],
+    'slow_over_2s{name:home}': ['rate>=0'],
+    'slow_over_2s{name:attendance}': ['rate>=0'],
+    'slow_over_2s{name:history}': ['rate>=0'],
+    'slow_over_2s{name:sync}': ['rate>=0'],
+  },
 };
+
+function record(res, name) {
+  slow.add(res.timings.duration > SLO_MS, { name });
+  return res;
+}
 
 function params(name, token) {
   return { headers: { Authorization: `Bearer ${token}`, Accept: 'application/json' }, timeout: '60s', tags: { name } };
@@ -35,7 +62,7 @@ export default function () {
 
   if (!sessionDone) {
     sessionDone = true;
-    const home = http.get(`${BASE}/api/home`, params('home', token));
+    const home = record(http.get(`${BASE}/api/home`, params('home', token)), 'home');
     check(home, { 'home 200': (r) => r.status === 200 });
 
     const res = http.post(`${BASE}/api/attendance`, {
@@ -45,12 +72,13 @@ export default function () {
       client_key: `bench:${RUN_ID}:${__VU}`,
       photo: http.file(photo, 'photo.jpg', 'image/jpeg'),
     }, params('attendance', token));
+    record(res, 'attendance');
     check(res, { 'presensi 201': (r) => r.status === 201 });
 
-    http.get(`${BASE}/api/home`, params('home', token));                 // muat ulang setelah presensi
-    http.get(`${BASE}/api/attendance/history`, params('history', token));
+    record(http.get(`${BASE}/api/home`, params('home', token)), 'home');               // muat ulang setelah presensi
+    record(http.get(`${BASE}/api/attendance/history`, params('history', token)), 'history');
   } else {
-    http.get(`${BASE}/api/sync/versions`, params('sync', token));       // aplikasi tetap terbuka
+    record(http.get(`${BASE}/api/sync/versions`, params('sync', token)), 'sync');     // aplikasi tetap terbuka
   }
   sleep(1);
 }

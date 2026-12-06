@@ -15,6 +15,6 @@
 | RAM terlapor oleh Docker Engine | 12.599.218.176 byte |
 | Batas kontainer gabungan | 9 CPU dan 6,75 GiB |
 
-Pertahankan versi, konteks dan alokasi ini selama seluruh run. Sambungkan Mac ke listrik dan tutup aplikasi berat sebelum pengukuran.
+Pertahankan versi, konteks dan alokasi ini selama seluruh run. Tutup aplikasi berat sebelum pengukuran. Daya baterai boleh, asalkan Low Power Mode mati dan baterai minimal 30%.
 
 Dump awal dibuat di OrbStack dari MySQL 8.0, dengan SHA-256 `1e6347b8267045e7ee5f8ad0f518dde75c75bec8ad9baa654a23e59c4ada1464`.

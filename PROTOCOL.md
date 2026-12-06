@@ -1,5 +1,18 @@
 # Protokol pengujian burst-lab
 
+## Indikator bottleneck dan metrik utama
+
+Ditetapkan sebelum run resmi pertama.
+
+- **Batas layanan (SLO):** 2 detik per request.
+- **Metrik utama:** p95 dan p99 latensi per endpoint (home, attendance, history, sync), proporsi request di atas 2 detik (`slow_over_2s`), throughput (req/s), dan error rate.
+- **Bottleneck dinyatakan ada** jika CPU sebuah kontainer mendekati batasnya (rata-rata ≥ 90% dari batas selama beban) **dan** antrean menurut Little's Law (L = X·W̄) jauh melebihi jumlah worker FPM.
+- **CPU** diukur dengan `docker stats` (satu sampel ±2 detik). Nilai sesaat dapat sedikit melebihi batas karena cara pengambilan sampel; yang dilaporkan adalah rata-rata dan persentil 95, bukan puncak mutlak.
+- **Timeout klien** 60 detik, sama di semua skenario.
+- **Daya:** baterai atau listrik, Low Power Mode mati, baterai ≥ 30%. Dicatat di `meta.txt`.
+- **Kebenaran transaksi:** setiap run wajib 500 presensi tersimpan, 0 foto tertunda, 0 duplikat.
+
+
 ## 4. Membuat branch skenario S0–S3
 
 ### S0: kondisi awal
@@ -121,7 +134,7 @@ Jika ketiganya sesuai, lanjut `make run RUN=2`, dan seterusnya sampai `RUN=5`.
 | 3 | `git switch s2 && make build`, lalu `make run RUN=1` … `RUN=5` | `burst-lab-results/s2/run1..5` |
 | 4 | `git switch s3 && make build`, lalu `make run RUN=1` … `RUN=5` | `burst-lab-results/s3/run1..5` |
 
-Tahap boleh dikerjakan di hari yang berbeda. Tidak ada efek antartahap karena setiap run diawali reset penuh. Yang penting, kondisi Mac sama setiap kali: dicolok ke listrik, aplikasi berat ditutup, dan alokasi OrbStack tidak diubah.
+Tahap boleh dikerjakan di hari yang berbeda. Tidak ada efek antartahap karena setiap run diawali reset penuh. Yang penting, kondisi Mac sama setiap kali: aplikasi berat ditutup, alokasi OrbStack tidak diubah, Low Power Mode mati, dan baterai minimal 30% (run otomatis ditolak jika tidak terpenuhi). Pengujian boleh memakai daya baterai; sumber daya dicatat di `meta.txt` setiap run.
 
 ### Isi folder satu run
 
