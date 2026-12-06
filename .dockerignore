@@ -1,0 +1,10 @@
+.git
+vendor
+node_modules
+runtime
+.env
+storage/logs/*
+storage/framework/cache/*
+storage/framework/views/*
+database/*.sqlite
+docker/mysql/seed.sql.gz

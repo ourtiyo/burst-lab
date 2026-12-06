@@ -1,0 +1,53 @@
+name: burst-lab
+
+x-app: &app
+  image: burst-lab-app
+  build: { context: ., dockerfile: docker/php/Dockerfile }
+  env_file: [ docker/base.env, docker/scenario.env ]
+  volumes: [ "storage:/var/www/storage/app" ]
+  networks: [ lab ]
+
+services:
+  app:
+    <<: *app
+    depends_on: { db: { condition: service_healthy }, redis: { condition: service_healthy } }
+    deploy: { resources: { limits: { cpus: "2", memory: 2g } } }
+
+  queue:
+    <<: *app
+    command: ["su", "-s", "/bin/sh", "www-data", "-c", "php artisan queue:work --queue=photos --sleep=1 --tries=3"]
+    depends_on: [ app ]
+    deploy: { resources: { limits: { cpus: "1", memory: 1g } } }
+
+  nginx:
+    image: nginx:1.27-alpine
+    volumes: [ "./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro", "./public:/var/www/public:ro" ]
+    ports: [ "127.0.0.1:8080:80" ]
+    depends_on: [ app ]
+    deploy: { resources: { limits: { cpus: "1", memory: 256m } } }
+    networks: [ lab ]
+
+  db:
+    image: mysql:8.0
+    environment: { MYSQL_DATABASE: burst, MYSQL_USER: burst, MYSQL_PASSWORD: burst, MYSQL_ROOT_PASSWORD: root }
+    volumes: [ "dbdata:/var/lib/mysql", "./docker/mysql/my.cnf:/etc/mysql/conf.d/lab.cnf:ro" ]
+    healthcheck: { test: ["CMD-SHELL", "mysql --protocol=tcp -h 127.0.0.1 -u burst -p\"$$MYSQL_PASSWORD\" burst -e 'SELECT 1'"], interval: 3s, retries: 60 }
+    deploy: { resources: { limits: { cpus: "2", memory: 2g } } }
+    networks: [ lab ]
+
+  redis:
+    image: redis:7.2-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 3s, retries: 20 }
+    deploy: { resources: { limits: { cpus: "1", memory: 512m } } }
+    networks: [ lab ]
+
+  k6:
+    image: grafana/k6:1.0.0
+    profiles: [ "load" ]
+    volumes: [ "./load:/load:ro", "./runtime:/runtime:ro", "${LAB_OUT:-./runtime/out}:/out" ]
+    deploy: { resources: { limits: { cpus: "2", memory: 1g } } }
+    networks: [ lab ]
+
+volumes: { dbdata: {}, storage: {} }
+networks: { lab: {} }
