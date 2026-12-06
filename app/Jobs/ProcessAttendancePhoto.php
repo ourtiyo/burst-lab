@@ -22,14 +22,14 @@ class ProcessAttendancePhoto implements ShouldQueue
         $small = imagescale($img, 640);
         ob_start();
         imagejpeg($small, null, 70);
-        $out = 'photos/processed/' . basename($a->photo_raw);
+        $out = 'photos/processed/'.basename($a->photo_raw);
         Storage::put($out, ob_get_clean());
         imagedestroy($img);
         imagedestroy($small);
 
         $a->update([
-            'photo_path'   => $out,
-            'photo_hash'   => hash_file('sha256', $src),
+            'photo_path' => $out,
+            'photo_hash' => hash_file('sha256', $src),
             'photo_status' => 'done',
         ]);
     }
