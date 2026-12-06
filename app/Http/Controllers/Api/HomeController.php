@@ -24,7 +24,7 @@ class HomeController extends Controller
         $announcements = Cache::remember("announcements:{$user->unit_id}", 300, fn () => Announcement::where(fn ($q) => $q->whereNull('unit_id')->orWhere('unit_id', $user->unit_id))
             ->latest()->take(5)->get());
 
-        $notifications = UserNotification::where('user_id', $user->id)   // S1: tambah ->with('sender:id,name')
+        $notifications = UserNotification::with('sender:id,name')->where('user_id', $user->id)
             ->latest()->take(10)->get()
             ->map(fn ($n) => [
                 'id' => $n->id, 'title' => $n->title, 'read' => (bool) $n->read_at,
