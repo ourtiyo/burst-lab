@@ -29,4 +29,6 @@ Jalankan lima run per skenario, `RUN=1` sampai `RUN=5`, satu perintah per run. P
 
 Hasil ditulis ke `../burst-lab-results/<skenario>/run<n>/`. File `summary.json` berisi throughput, latensi dan error per endpoint, serta proporsi request di atas 2 detik. File `transactions.json` mencatat presensi, foto, dan duplikasi. Sumber daya dan persentase baterai dicatat di `meta.txt`.
 
+Hasil mentah 25 run yang dilaporkan dalam naskah (S0, S1, S2, S3a, dan S3, masing-masing lima run) tersedia di branch [`data`](https://github.com/ourtiyo/burst-lab/tree/data/results), folder `results/`.
+
 Untuk pengembangan lokal, jalankan `make build` lalu `make up` dan buka `http://127.0.0.1:18080`. Kredensial dan kunci Docker khusus untuk data sintetis di mesin lokal.
