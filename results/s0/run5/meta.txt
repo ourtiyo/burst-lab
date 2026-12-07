@@ -1,0 +1,18 @@
+run_id=s0_run5
+commit=65ec5d01e06cbf261756c537a1ace844ac86afb2
+branch=s0
+k6_script_sha=2918c76a616bce63ef562a665e13f32aeb21581e
+seed_sha256=1e6347b8267045e7ee5f8ad0f518dde75c75bec8ad9baa654a23e59c4ada1464
+docker_context=orbstack
+docker_engine=29.8.2 vm_cpu=12 vm_memory_bytes=12599218176
+mulai=2026-12-06T05:51:30Z
+daya_mulai=Battery Power baterai=68% low_power_mode=0
+LAB_SCENARIO=s0
+CACHE_STORE=database
+QUEUE_CONNECTION=sync
+LAB_OPCACHE=0
+LAB_FPM_WORKERS=20
+k6_mulai=2026-12-06T05:54:19Z
+k6_exit=0
+selesai=2026-12-06T05:56:39Z
+daya_selesai=Battery Power baterai=66% low_power_mode=0

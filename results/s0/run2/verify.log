@@ -1,0 +1,9 @@
+komponen         target     aktual    
+skenario         s0         s0        
+cache            database   database  
+queue            sync       sync      
+opcache          Off        Off       
+fpm_workers      20         20        
+indeks_presensi  0          0         
+antrean          0          0         
+VERIFIKASI OK

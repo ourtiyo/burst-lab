@@ -1,0 +1,18 @@
+run_id=s2_run3
+commit=2a4682d3b4986b10bb68437cf75d177128a63c78
+branch=s2
+k6_script_sha=2918c76a616bce63ef562a665e13f32aeb21581e
+seed_sha256=1e6347b8267045e7ee5f8ad0f518dde75c75bec8ad9baa654a23e59c4ada1464
+docker_context=orbstack
+docker_engine=29.8.2 vm_cpu=12 vm_memory_bytes=12599218176
+mulai=2026-12-07T04:08:15Z
+daya_mulai=AC Power baterai=43% low_power_mode=0
+LAB_SCENARIO=s2
+CACHE_STORE=redis
+QUEUE_CONNECTION=redis
+LAB_OPCACHE=0
+LAB_FPM_WORKERS=20
+k6_mulai=2026-12-07T04:12:36Z
+k6_exit=0
+selesai=2026-12-07T04:15:02Z
+daya_selesai=AC Power baterai=51% low_power_mode=0

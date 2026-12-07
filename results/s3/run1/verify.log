@@ -1,0 +1,9 @@
+komponen         target     aktual    
+skenario         s3         s3        
+cache            redis      redis     
+queue            redis      redis     
+opcache          On         On        
+fpm_workers      40         40        
+indeks_presensi  2          2         
+antrean          0          0         
+VERIFIKASI OK

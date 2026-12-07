@@ -1,0 +1,420 @@
+2026-12-07T05:17:54Z
+burst-lab-queue-1,8.66%,36.32MiB / 1GiB
+burst-lab-nginx-1,1.06%,9.941MiB / 256MiB
+burst-lab-app-1,15.90%,76.13MiB / 2GiB
+burst-lab-redis-1,0.41%,5.004MiB / 512MiB
+burst-lab-db-1,7.03%,527.5MiB / 2GiB
+2026-12-07T05:17:56Z
+burst-lab-k6-run-625cef044551,2.45%,425.9MiB / 1GiB
+burst-lab-queue-1,9.92%,36.27MiB / 1GiB
+burst-lab-nginx-1,1.61%,10.52MiB / 256MiB
+burst-lab-app-1,21.15%,77MiB / 2GiB
+burst-lab-redis-1,1.76%,8.23MiB / 512MiB
+burst-lab-db-1,10.36%,527.5MiB / 2GiB
+2026-12-07T05:17:58Z
+burst-lab-k6-run-625cef044551,2.45%,437MiB / 1GiB
+burst-lab-queue-1,6.53%,36.27MiB / 1GiB
+burst-lab-nginx-1,1.56%,10.82MiB / 256MiB
+burst-lab-app-1,21.96%,78.4MiB / 2GiB
+burst-lab-redis-1,0.36%,5.426MiB / 512MiB
+burst-lab-db-1,9.94%,528.1MiB / 2GiB
+2026-12-07T05:18:00Z
+burst-lab-k6-run-625cef044551,2.56%,448.9MiB / 1GiB
+burst-lab-queue-1,3.17%,36.27MiB / 1GiB
+burst-lab-nginx-1,1.63%,10.03MiB / 256MiB
+burst-lab-app-1,23.77%,79.68MiB / 2GiB
+burst-lab-redis-1,1.02%,5.246MiB / 512MiB
+burst-lab-db-1,10.76%,527.8MiB / 2GiB
+2026-12-07T05:18:02Z
+burst-lab-k6-run-625cef044551,9.85%,461MiB / 1GiB
+burst-lab-queue-1,7.40%,36.35MiB / 1GiB
+burst-lab-nginx-1,2.21%,9.855MiB / 256MiB
+burst-lab-app-1,28.35%,80.88MiB / 2GiB
+burst-lab-redis-1,0.99%,8.828MiB / 512MiB
+burst-lab-db-1,10.67%,527.9MiB / 2GiB
+2026-12-07T05:18:04Z
+burst-lab-k6-run-625cef044551,2.50%,461.6MiB / 1GiB
+burst-lab-queue-1,7.27%,36.43MiB / 1GiB
+burst-lab-nginx-1,1.70%,10.05MiB / 256MiB
+burst-lab-app-1,26.48%,81.94MiB / 2GiB
+burst-lab-redis-1,0.31%,5.906MiB / 512MiB
+burst-lab-db-1,10.34%,528.3MiB / 2GiB
+2026-12-07T05:18:06Z
+burst-lab-k6-run-625cef044551,2.17%,462.1MiB / 1GiB
+burst-lab-queue-1,7.07%,36.53MiB / 1GiB
+burst-lab-nginx-1,1.66%,10.13MiB / 256MiB
+burst-lab-app-1,24.35%,82.29MiB / 2GiB
+burst-lab-redis-1,0.30%,5.945MiB / 512MiB
+burst-lab-db-1,11.47%,528MiB / 2GiB
+2026-12-07T05:18:08Z
+burst-lab-k6-run-625cef044551,3.07%,462.4MiB / 1GiB
+burst-lab-queue-1,7.17%,36.53MiB / 1GiB
+burst-lab-nginx-1,2.17%,10.31MiB / 256MiB
+burst-lab-app-1,31.50%,82.21MiB / 2GiB
+burst-lab-redis-1,1.33%,5.891MiB / 512MiB
+burst-lab-db-1,11.61%,528.4MiB / 2GiB
+2026-12-07T05:18:10Z
+burst-lab-k6-run-625cef044551,2.30%,470.7MiB / 1GiB
+burst-lab-queue-1,6.07%,37.53MiB / 1GiB
+burst-lab-nginx-1,1.81%,11.02MiB / 256MiB
+burst-lab-app-1,28.51%,83.27MiB / 2GiB
+burst-lab-redis-1,0.24%,5.855MiB / 512MiB
+burst-lab-db-1,11.20%,529.7MiB / 2GiB
+2026-12-07T05:18:12Z
+burst-lab-k6-run-625cef044551,2.34%,480.5MiB / 1GiB
+burst-lab-queue-1,7.14%,37.54MiB / 1GiB
+burst-lab-nginx-1,1.81%,10.69MiB / 256MiB
+burst-lab-app-1,27.42%,83.69MiB / 2GiB
+burst-lab-redis-1,0.27%,5.727MiB / 512MiB
+burst-lab-db-1,12.64%,529.6MiB / 2GiB
+2026-12-07T05:18:14Z
+burst-lab-k6-run-625cef044551,2.93%,494MiB / 1GiB
+burst-lab-queue-1,6.68%,37.53MiB / 1GiB
+burst-lab-nginx-1,2.23%,10.8MiB / 256MiB
+burst-lab-app-1,33.77%,83.77MiB / 2GiB
+burst-lab-redis-1,1.12%,5.82MiB / 512MiB
+burst-lab-db-1,12.84%,529.9MiB / 2GiB
+2026-12-07T05:18:16Z
+burst-lab-k6-run-625cef044551,3.16%,507.1MiB / 1GiB
+burst-lab-queue-1,6.88%,42.03MiB / 1GiB
+burst-lab-nginx-1,2.38%,11MiB / 256MiB
+burst-lab-app-1,36.82%,83.34MiB / 2GiB
+burst-lab-redis-1,0.28%,5.809MiB / 512MiB
+burst-lab-db-1,13.07%,530.7MiB / 2GiB
+2026-12-07T05:18:18Z
+burst-lab-k6-run-625cef044551,2.79%,520.5MiB / 1GiB
+burst-lab-queue-1,4.79%,37.53MiB / 1GiB
+burst-lab-nginx-1,2.00%,10.83MiB / 256MiB
+burst-lab-app-1,32.27%,83.09MiB / 2GiB
+burst-lab-redis-1,0.22%,6.316MiB / 512MiB
+burst-lab-db-1,13.87%,530.3MiB / 2GiB
+2026-12-07T05:18:20Z
+burst-lab-k6-run-625cef044551,2.97%,535.9MiB / 1GiB
+burst-lab-queue-1,5.36%,37.53MiB / 1GiB
+burst-lab-nginx-1,2.20%,10.57MiB / 256MiB
+burst-lab-app-1,34.77%,83.36MiB / 2GiB
+burst-lab-redis-1,0.63%,9.012MiB / 512MiB
+burst-lab-db-1,12.86%,530MiB / 2GiB
+2026-12-07T05:18:22Z
+burst-lab-k6-run-625cef044551,3.35%,551.5MiB / 1GiB
+burst-lab-queue-1,5.68%,37.62MiB / 1GiB
+burst-lab-nginx-1,2.51%,11.03MiB / 256MiB
+burst-lab-app-1,39.24%,83.33MiB / 2GiB
+burst-lab-redis-1,0.27%,6.246MiB / 512MiB
+burst-lab-db-1,13.80%,531MiB / 2GiB
+2026-12-07T05:18:24Z
+burst-lab-k6-run-625cef044551,3.08%,566.9MiB / 1GiB
+burst-lab-queue-1,4.82%,37.62MiB / 1GiB
+burst-lab-nginx-1,2.04%,10.45MiB / 256MiB
+burst-lab-app-1,32.19%,83.44MiB / 2GiB
+burst-lab-redis-1,0.39%,6.336MiB / 512MiB
+burst-lab-db-1,15.57%,568.1MiB / 2GiB
+2026-12-07T05:18:26Z
+burst-lab-k6-run-625cef044551,3.05%,584.1MiB / 1GiB
+burst-lab-queue-1,5.22%,37.62MiB / 1GiB
+burst-lab-nginx-1,2.25%,10.29MiB / 256MiB
+burst-lab-app-1,37.16%,83.2MiB / 2GiB
+burst-lab-redis-1,0.66%,9MiB / 512MiB
+burst-lab-db-1,12.52%,568.3MiB / 2GiB
+2026-12-07T05:18:28Z
+burst-lab-k6-run-625cef044551,3.06%,601.9MiB / 1GiB
+burst-lab-queue-1,5.13%,37.62MiB / 1GiB
+burst-lab-nginx-1,2.26%,10.67MiB / 256MiB
+burst-lab-app-1,36.73%,83.53MiB / 2GiB
+burst-lab-redis-1,0.23%,6.242MiB / 512MiB
+burst-lab-db-1,12.40%,568.5MiB / 2GiB
+2026-12-07T05:18:30Z
+burst-lab-k6-run-625cef044551,3.02%,617.9MiB / 1GiB
+burst-lab-queue-1,5.18%,37.62MiB / 1GiB
+burst-lab-nginx-1,2.14%,10.89MiB / 256MiB
+burst-lab-app-1,35.67%,83.12MiB / 2GiB
+burst-lab-redis-1,1.11%,6.562MiB / 512MiB
+burst-lab-db-1,14.17%,570.8MiB / 2GiB
+2026-12-07T05:18:32Z
+burst-lab-k6-run-625cef044551,3.31%,635.6MiB / 1GiB
+burst-lab-queue-1,6.24%,37.62MiB / 1GiB
+burst-lab-nginx-1,2.47%,11.05MiB / 256MiB
+burst-lab-app-1,38.97%,83.2MiB / 2GiB
+burst-lab-redis-1,0.22%,6.547MiB / 512MiB
+burst-lab-db-1,13.91%,570.9MiB / 2GiB
+2026-12-07T05:18:34Z
+burst-lab-k6-run-625cef044551,3.53%,654.3MiB / 1GiB
+burst-lab-queue-1,6.05%,37.64MiB / 1GiB
+burst-lab-nginx-1,2.59%,10.76MiB / 256MiB
+burst-lab-app-1,40.70%,83.27MiB / 2GiB
+burst-lab-redis-1,0.23%,6.336MiB / 512MiB
+burst-lab-db-1,14.72%,571.1MiB / 2GiB
+2026-12-07T05:18:36Z
+burst-lab-k6-run-625cef044551,3.53%,673.4MiB / 1GiB
+burst-lab-queue-1,1.87%,42.54MiB / 1GiB
+burst-lab-nginx-1,2.64%,10.86MiB / 256MiB
+burst-lab-app-1,41.94%,83.66MiB / 2GiB
+burst-lab-redis-1,1.08%,6.062MiB / 512MiB
+burst-lab-db-1,16.37%,571.1MiB / 2GiB
+2026-12-07T05:18:38Z
+burst-lab-k6-run-625cef044551,3.75%,690.6MiB / 1GiB
+burst-lab-queue-1,4.45%,37.62MiB / 1GiB
+burst-lab-nginx-1,2.75%,10.83MiB / 256MiB
+burst-lab-app-1,41.92%,83.25MiB / 2GiB
+burst-lab-redis-1,0.19%,6.047MiB / 512MiB
+burst-lab-db-1,15.58%,571.4MiB / 2GiB
+2026-12-07T05:18:40Z
+burst-lab-k6-run-625cef044551,3.60%,709.9MiB / 1GiB
+burst-lab-queue-1,4.46%,37.62MiB / 1GiB
+burst-lab-nginx-1,2.61%,11.36MiB / 256MiB
+burst-lab-app-1,41.93%,83MiB / 2GiB
+burst-lab-redis-1,0.21%,6.328MiB / 512MiB
+burst-lab-db-1,15.03%,572.4MiB / 2GiB
+2026-12-07T05:18:42Z
+burst-lab-k6-run-625cef044551,3.94%,729.6MiB / 1GiB
+burst-lab-queue-1,4.78%,37.62MiB / 1GiB
+burst-lab-nginx-1,2.98%,10.79MiB / 256MiB
+burst-lab-app-1,45.80%,83.34MiB / 2GiB
+burst-lab-redis-1,1.12%,5.945MiB / 512MiB
+burst-lab-db-1,18.20%,572.4MiB / 2GiB
+2026-12-07T05:18:44Z
+burst-lab-k6-run-625cef044551,7.83%,748MiB / 1GiB
+burst-lab-queue-1,4.63%,37.62MiB / 1GiB
+burst-lab-nginx-1,3.06%,11.19MiB / 256MiB
+burst-lab-app-1,46.39%,83.28MiB / 2GiB
+burst-lab-redis-1,0.19%,5.934MiB / 512MiB
+burst-lab-db-1,16.63%,572.7MiB / 2GiB
+2026-12-07T05:18:46Z
+burst-lab-k6-run-625cef044551,3.75%,748.5MiB / 1GiB
+burst-lab-queue-1,6.25%,37.62MiB / 1GiB
+burst-lab-nginx-1,3.05%,10.95MiB / 256MiB
+burst-lab-app-1,49.82%,83.55MiB / 2GiB
+burst-lab-redis-1,0.21%,6.188MiB / 512MiB
+burst-lab-db-1,16.41%,573.4MiB / 2GiB
+2026-12-07T05:18:49Z
+burst-lab-k6-run-625cef044551,4.01%,748.5MiB / 1GiB
+burst-lab-queue-1,5.88%,37.62MiB / 1GiB
+burst-lab-nginx-1,3.38%,11.08MiB / 256MiB
+burst-lab-app-1,57.26%,83.46MiB / 2GiB
+burst-lab-redis-1,1.18%,6.066MiB / 512MiB
+burst-lab-db-1,19.55%,573.4MiB / 2GiB
+2026-12-07T05:18:51Z
+burst-lab-k6-run-625cef044551,4.26%,748.5MiB / 1GiB
+burst-lab-queue-1,5.78%,37.63MiB / 1GiB
+burst-lab-nginx-1,3.47%,10.3MiB / 256MiB
+burst-lab-app-1,58.75%,83.36MiB / 2GiB
+burst-lab-redis-1,0.20%,6.051MiB / 512MiB
+burst-lab-db-1,19.27%,573.2MiB / 2GiB
+2026-12-07T05:18:53Z
+burst-lab-k6-run-625cef044551,4.19%,749MiB / 1GiB
+burst-lab-queue-1,1.61%,42.13MiB / 1GiB
+burst-lab-nginx-1,3.39%,11.07MiB / 256MiB
+burst-lab-app-1,54.97%,83.44MiB / 2GiB
+burst-lab-redis-1,0.21%,6.277MiB / 512MiB
+burst-lab-db-1,17.70%,572.8MiB / 2GiB
+2026-12-07T05:18:55Z
+burst-lab-k6-run-625cef044551,4.67%,741.9MiB / 1GiB
+burst-lab-queue-1,9.06%,37.67MiB / 1GiB
+burst-lab-nginx-1,3.87%,10.55MiB / 256MiB
+burst-lab-app-1,65.93%,84.22MiB / 2GiB
+burst-lab-redis-1,1.18%,6.352MiB / 512MiB
+burst-lab-db-1,20.77%,573.7MiB / 2GiB
+2026-12-07T05:18:57Z
+burst-lab-k6-run-625cef044551,4.66%,742.4MiB / 1GiB
+burst-lab-queue-1,10.04%,37.67MiB / 1GiB
+burst-lab-nginx-1,3.77%,10.58MiB / 256MiB
+burst-lab-app-1,61.69%,84.47MiB / 2GiB
+burst-lab-redis-1,0.33%,6.312MiB / 512MiB
+burst-lab-db-1,19.14%,573.2MiB / 2GiB
+2026-12-07T05:18:59Z
+burst-lab-k6-run-625cef044551,4.59%,742.4MiB / 1GiB
+burst-lab-queue-1,10.77%,37.67MiB / 1GiB
+burst-lab-nginx-1,3.80%,10.93MiB / 256MiB
+burst-lab-app-1,62.45%,83.97MiB / 2GiB
+burst-lab-redis-1,0.32%,6.285MiB / 512MiB
+burst-lab-db-1,19.56%,573.8MiB / 2GiB
+2026-12-07T05:19:01Z
+burst-lab-k6-run-625cef044551,5.10%,742.4MiB / 1GiB
+burst-lab-queue-1,9.02%,37.58MiB / 1GiB
+burst-lab-nginx-1,4.15%,10.87MiB / 256MiB
+burst-lab-app-1,66.85%,84.38MiB / 2GiB
+burst-lab-redis-1,1.12%,5.902MiB / 512MiB
+burst-lab-db-1,22.85%,574MiB / 2GiB
+2026-12-07T05:19:03Z
+burst-lab-k6-run-625cef044551,5.22%,743.5MiB / 1GiB
+burst-lab-queue-1,10.60%,37.67MiB / 1GiB
+burst-lab-nginx-1,4.43%,10.81MiB / 256MiB
+burst-lab-app-1,70.76%,84.13MiB / 2GiB
+burst-lab-redis-1,0.30%,6.133MiB / 512MiB
+burst-lab-db-1,22.86%,573.2MiB / 2GiB
+2026-12-07T05:19:05Z
+burst-lab-k6-run-625cef044551,5.30%,744.3MiB / 1GiB
+burst-lab-queue-1,7.21%,37.67MiB / 1GiB
+burst-lab-nginx-1,4.58%,10.36MiB / 256MiB
+burst-lab-app-1,73.64%,84.19MiB / 2GiB
+burst-lab-redis-1,0.27%,6.113MiB / 512MiB
+burst-lab-db-1,23.36%,573.9MiB / 2GiB
+2026-12-07T05:19:07Z
+burst-lab-k6-run-625cef044551,5.31%,744.6MiB / 1GiB
+burst-lab-queue-1,8.93%,37.67MiB / 1GiB
+burst-lab-nginx-1,4.56%,11.4MiB / 256MiB
+burst-lab-app-1,76.18%,84.05MiB / 2GiB
+burst-lab-redis-1,1.08%,6.004MiB / 512MiB
+burst-lab-db-1,25.04%,574.5MiB / 2GiB
+2026-12-07T05:19:09Z
+burst-lab-k6-run-625cef044551,10.15%,752.1MiB / 1GiB
+burst-lab-queue-1,10.08%,37.67MiB / 1GiB
+burst-lab-nginx-1,4.94%,11.12MiB / 256MiB
+burst-lab-app-1,78.06%,84.19MiB / 2GiB
+burst-lab-redis-1,0.32%,6.234MiB / 512MiB
+burst-lab-db-1,24.42%,574.9MiB / 2GiB
+2026-12-07T05:19:11Z
+burst-lab-k6-run-625cef044551,6.05%,752.2MiB / 1GiB
+burst-lab-queue-1,11.07%,37.67MiB / 1GiB
+burst-lab-nginx-1,4.94%,10.91MiB / 256MiB
+burst-lab-app-1,80.94%,84.07MiB / 2GiB
+burst-lab-redis-1,0.32%,5.539MiB / 512MiB
+burst-lab-db-1,25.04%,575.2MiB / 2GiB
+2026-12-07T05:19:13Z
+burst-lab-k6-run-625cef044551,6.31%,752.2MiB / 1GiB
+burst-lab-queue-1,9.04%,37.67MiB / 1GiB
+burst-lab-nginx-1,5.27%,10.82MiB / 256MiB
+burst-lab-app-1,86.27%,83.96MiB / 2GiB
+burst-lab-redis-1,1.09%,5.836MiB / 512MiB
+burst-lab-db-1,27.67%,574.6MiB / 2GiB
+2026-12-07T05:19:15Z
+burst-lab-k6-run-625cef044551,7.03%,752.5MiB / 1GiB
+burst-lab-queue-1,2.26%,42.17MiB / 1GiB
+burst-lab-nginx-1,5.54%,10.77MiB / 256MiB
+burst-lab-app-1,90.22%,84.24MiB / 2GiB
+burst-lab-redis-1,0.25%,5.824MiB / 512MiB
+burst-lab-db-1,27.55%,574.7MiB / 2GiB
+2026-12-07T05:19:17Z
+burst-lab-k6-run-625cef044551,6.41%,752.8MiB / 1GiB
+burst-lab-queue-1,9.12%,37.67MiB / 1GiB
+burst-lab-nginx-1,5.37%,10.95MiB / 256MiB
+burst-lab-app-1,89.21%,84.07MiB / 2GiB
+burst-lab-redis-1,0.31%,5.977MiB / 512MiB
+burst-lab-db-1,27.19%,575.2MiB / 2GiB
+2026-12-07T05:19:19Z
+burst-lab-k6-run-625cef044551,6.51%,752.8MiB / 1GiB
+burst-lab-queue-1,8.21%,37.67MiB / 1GiB
+burst-lab-nginx-1,5.55%,10.66MiB / 256MiB
+burst-lab-app-1,92.69%,84.32MiB / 2GiB
+burst-lab-redis-1,1.09%,6.066MiB / 512MiB
+burst-lab-db-1,29.79%,575.3MiB / 2GiB
+2026-12-07T05:19:21Z
+burst-lab-k6-run-625cef044551,6.67%,753MiB / 1GiB
+burst-lab-queue-1,10.15%,37.67MiB / 1GiB
+burst-lab-nginx-1,5.73%,10.91MiB / 256MiB
+burst-lab-app-1,95.67%,83.97MiB / 2GiB
+burst-lab-redis-1,0.31%,6.039MiB / 512MiB
+burst-lab-db-1,27.98%,575.6MiB / 2GiB
+2026-12-07T05:19:23Z
+burst-lab-k6-run-625cef044551,7.02%,753MiB / 1GiB
+burst-lab-queue-1,10.95%,37.67MiB / 1GiB
+burst-lab-nginx-1,5.88%,11.43MiB / 256MiB
+burst-lab-app-1,99.00%,84.64MiB / 2GiB
+burst-lab-redis-1,0.34%,6.086MiB / 512MiB
+burst-lab-db-1,29.43%,576.5MiB / 2GiB
+2026-12-07T05:19:25Z
+burst-lab-k6-run-625cef044551,7.03%,753.1MiB / 1GiB
+burst-lab-queue-1,2.98%,42.59MiB / 1GiB
+burst-lab-nginx-1,6.02%,10.33MiB / 256MiB
+burst-lab-app-1,101.77%,84.11MiB / 2GiB
+burst-lab-redis-1,1.14%,5.801MiB / 512MiB
+burst-lab-db-1,30.37%,576.4MiB / 2GiB
+2026-12-07T05:19:27Z
+burst-lab-k6-run-625cef044551,6.96%,756.9MiB / 1GiB
+burst-lab-queue-1,8.62%,37.67MiB / 1GiB
+burst-lab-nginx-1,6.04%,10.88MiB / 256MiB
+burst-lab-app-1,104.21%,84.22MiB / 2GiB
+burst-lab-redis-1,0.30%,6.035MiB / 512MiB
+burst-lab-db-1,29.35%,577.2MiB / 2GiB
+2026-12-07T05:19:29Z
+burst-lab-k6-run-625cef044551,7.31%,759.6MiB / 1GiB
+burst-lab-queue-1,10.21%,37.67MiB / 1GiB
+burst-lab-nginx-1,6.37%,10.57MiB / 256MiB
+burst-lab-app-1,105.82%,84.14MiB / 2GiB
+burst-lab-redis-1,0.32%,5.793MiB / 512MiB
+burst-lab-db-1,30.52%,577.1MiB / 2GiB
+2026-12-07T05:19:31Z
+burst-lab-k6-run-625cef044551,7.48%,759.9MiB / 1GiB
+burst-lab-queue-1,10.07%,37.67MiB / 1GiB
+burst-lab-nginx-1,6.37%,10.96MiB / 256MiB
+burst-lab-app-1,110.82%,84.43MiB / 2GiB
+burst-lab-redis-1,1.20%,5.414MiB / 512MiB
+burst-lab-db-1,33.59%,577.6MiB / 2GiB
+2026-12-07T05:19:33Z
+burst-lab-k6-run-625cef044551,7.78%,759.9MiB / 1GiB
+burst-lab-queue-1,8.66%,37.67MiB / 1GiB
+burst-lab-nginx-1,6.86%,11.45MiB / 256MiB
+burst-lab-app-1,116.31%,84.63MiB / 2GiB
+burst-lab-redis-1,0.32%,5.645MiB / 512MiB
+burst-lab-db-1,32.73%,577.2MiB / 2GiB
+2026-12-07T05:19:35Z
+burst-lab-k6-run-625cef044551,7.69%,759.9MiB / 1GiB
+burst-lab-queue-1,9.69%,42.18MiB / 1GiB
+burst-lab-nginx-1,6.99%,11.03MiB / 256MiB
+burst-lab-app-1,115.98%,84.19MiB / 2GiB
+burst-lab-redis-1,0.32%,5.832MiB / 512MiB
+burst-lab-db-1,33.44%,577.6MiB / 2GiB
+2026-12-07T05:19:37Z
+burst-lab-k6-run-625cef044551,8.15%,759.9MiB / 1GiB
+burst-lab-queue-1,9.06%,37.67MiB / 1GiB
+burst-lab-nginx-1,6.97%,11.16MiB / 256MiB
+burst-lab-app-1,120.44%,84.52MiB / 2GiB
+burst-lab-redis-1,1.20%,6.094MiB / 512MiB
+burst-lab-db-1,35.46%,577.5MiB / 2GiB
+2026-12-07T05:19:39Z
+burst-lab-k6-run-625cef044551,7.90%,760MiB / 1GiB
+burst-lab-queue-1,8.28%,37.58MiB / 1GiB
+burst-lab-nginx-1,6.86%,10.87MiB / 256MiB
+burst-lab-app-1,119.43%,84.58MiB / 2GiB
+burst-lab-redis-1,0.30%,6.07MiB / 512MiB
+burst-lab-db-1,33.26%,578.1MiB / 2GiB
+2026-12-07T05:19:41Z
+burst-lab-k6-run-625cef044551,7.36%,767.6MiB / 1GiB
+burst-lab-queue-1,10.03%,36.82MiB / 1GiB
+burst-lab-nginx-1,6.17%,10.37MiB / 256MiB
+burst-lab-app-1,131.29%,81.23MiB / 2GiB
+burst-lab-redis-1,0.36%,6.188MiB / 512MiB
+burst-lab-db-1,34.82%,575.9MiB / 2GiB
+2026-12-07T05:19:43Z
+burst-lab-k6-run-625cef044551,9.37%,773.9MiB / 1GiB
+burst-lab-queue-1,10.41%,36.82MiB / 1GiB
+burst-lab-nginx-1,8.27%,10.53MiB / 256MiB
+burst-lab-app-1,136.31%,81.23MiB / 2GiB
+burst-lab-redis-1,1.32%,6.051MiB / 512MiB
+burst-lab-db-1,37.34%,575.9MiB / 2GiB
+2026-12-07T05:19:45Z
+burst-lab-k6-run-625cef044551,8.50%,777.4MiB / 1GiB
+burst-lab-queue-1,0.04%,36.82MiB / 1GiB
+burst-lab-nginx-1,6.97%,10.68MiB / 256MiB
+burst-lab-app-1,122.79%,81.23MiB / 2GiB
+burst-lab-redis-1,0.10%,6.031MiB / 512MiB
+burst-lab-db-1,34.16%,575.2MiB / 2GiB
+2026-12-07T05:19:47Z
+burst-lab-k6-run-625cef044551,8.22%,777.4MiB / 1GiB
+burst-lab-queue-1,0.04%,36.82MiB / 1GiB
+burst-lab-nginx-1,6.30%,10.51MiB / 256MiB
+burst-lab-app-1,127.69%,81.23MiB / 2GiB
+burst-lab-redis-1,0.08%,5.273MiB / 512MiB
+burst-lab-db-1,34.83%,575.7MiB / 2GiB
+2026-12-07T05:19:49Z
+burst-lab-k6-run-625cef044551,8.90%,777.4MiB / 1GiB
+burst-lab-queue-1,0.03%,36.82MiB / 1GiB
+burst-lab-nginx-1,8.33%,10.68MiB / 256MiB
+burst-lab-app-1,124.74%,81.14MiB / 2GiB
+burst-lab-redis-1,1.13%,5.656MiB / 512MiB
+burst-lab-db-1,35.64%,575.9MiB / 2GiB
+2026-12-07T05:19:51Z
+burst-lab-k6-run-625cef044551,8.46%,777.4MiB / 1GiB
+burst-lab-queue-1,0.03%,36.82MiB / 1GiB
+burst-lab-nginx-1,7.03%,10.39MiB / 256MiB
+burst-lab-app-1,128.62%,81.14MiB / 2GiB
+burst-lab-redis-1,0.25%,6.656MiB / 512MiB
+burst-lab-db-1,34.54%,575.9MiB / 2GiB
+2026-12-07T05:19:53Z
+burst-lab-k6-run-625cef044551,8.82%,777.4MiB / 1GiB
+burst-lab-queue-1,0.02%,36.82MiB / 1GiB
+burst-lab-nginx-1,7.79%,10.38MiB / 256MiB
+burst-lab-app-1,127.94%,81.14MiB / 2GiB
+burst-lab-redis-1,0.12%,5.609MiB / 512MiB
+burst-lab-db-1,32.07%,576.4MiB / 2GiB
+2026-12-07T05:19:55Z

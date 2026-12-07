@@ -1,0 +1,9 @@
+komponen         target     aktual    
+skenario         s2         s2        
+cache            redis      redis     
+queue            redis      redis     
+opcache          Off        Off       
+fpm_workers      20         20        
+indeks_presensi  2          2         
+antrean          0          0         
+VERIFIKASI OK
